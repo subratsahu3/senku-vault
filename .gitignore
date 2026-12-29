@@ -3,3 +3,11 @@ temp/
 *.log
 .DS_Store
 Thumbs.db
+
+# Security & cache hygiene
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+security-artifacts/
