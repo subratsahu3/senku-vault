@@ -44,7 +44,7 @@ jobs:
           path: build-output/SenkuVault-v1.0.apk
 
       - name: Publish GitHub Release with APK
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           tag_name: v1.0.0-apk
           name: "Senku Vault Android APK v1.0.0"
