@@ -38,7 +38,7 @@ jobs:
           cp android/app/build/outputs/apk/debug/app-debug.apk build-output/SenkuVault-v1.0.apk
 
       - name: Upload APK Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: SenkuVault-v1.0-APK
           path: build-output/SenkuVault-v1.0.apk
